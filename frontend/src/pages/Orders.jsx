@@ -4,12 +4,13 @@ import api from "../api";
 export default function Orders() {
   const [orders, setOrders] = useState([]);
 
-  useEffect(() => {
-    api.get("/orders/my").then((res) => setOrders(res.data));
-  }, []);
-
+useEffect(() => {
+  api.get("/orders/my").then((res) => {
+    setOrders(res.data.orders);
+  });
+}, []);
   return (
-    <section>
+    <section className="my-order">
       <h1>My Orders</h1>
       {orders.map((order) => (
         <div className="order-card" key={order._id}>

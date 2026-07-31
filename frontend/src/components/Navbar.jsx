@@ -16,7 +16,7 @@ export default function Navbar() {
       </Link>
 
       <nav>
-        <Link to="/">Home</Link>
+        <Link to="/" className="home">Home</Link>
         <Link to="/cart" className="cart">
           <MdShoppingCart className="cart-icon" />
           <span className="cart-count">{cartCount}</span>
@@ -34,7 +34,7 @@ export default function Navbar() {
             <Link to="/login" className="link-button">
               Login
             </Link>
-            <Link to="/register">Register</Link>
+            <Link to="/register" className="register-btn">Register</Link>
           </>
         )}
       </nav>

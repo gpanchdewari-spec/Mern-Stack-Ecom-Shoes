@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-container">
         <div className="footer-brand">
-          <h2>ShopSphere</h2>
+          <h2>ELITE FEET</h2>
           <p>
             Discover quality products, amazing deals, and a better way to shop.
           </p>
@@ -49,7 +49,7 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <p>© 2026 EliteFeet. All rights reserved.</p>
-        <p>Made with ❤️ using MERN Stack</p>
+        <p>Made with ❤️ using Full Stack</p>
       </div>
     </footer>
   );

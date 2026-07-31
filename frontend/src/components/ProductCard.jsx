@@ -12,7 +12,7 @@ export default function ProductCard({ product }) {
         </Link>
 
         <span className="product-badge">NEW</span>
-        <button className="wishlist">♡</button>
+       
       </div>
 
       <div className="product-info">
